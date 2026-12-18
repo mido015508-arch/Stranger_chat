@@ -1,0 +1,13 @@
+{
+  "name": "stranger-chat-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Anonymous random stranger chat: one button, real-time pairing, owner dashboard. No dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
